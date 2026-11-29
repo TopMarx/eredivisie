@@ -1,21 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 119,
-      "code": 2639001,
-      "team_h": 15,
-      "team_h_score": null,
-      "team_a": 14,
-      "team_a_score": null,
-      "event": 14,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-11-28T15:30:00Z",
-      "event_name": "Speelronde 14",
-      "is_home": true
-    },
-    {
       "id": 127,
       "code": 2639009,
       "team_h": 16,
@@ -693,6 +678,35 @@
       "selected": 8952,
       "transfers_in": 42,
       "transfers_out": 257
+    },
+    {
+      "element": 86,
+      "fixture": 119,
+      "opponent_team": 14,
+      "total_points": 7,
+      "was_home": true,
+      "kickoff_time": "2026-11-28T15:30:00Z",
+      "team_h_score": 1,
+      "team_a_score": 0,
+      "round": 14,
+      "modified": false,
+      "minutes": 90,
+      "goals_scored": 0,
+      "assists": 0,
+      "clean_sheets": 1,
+      "goals_conceded": 0,
+      "penalties_saved": 0,
+      "penalties_missed": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 2,
+      "own_goals": 0,
+      "bonus": 1,
+      "value": 45,
+      "transfers_balance": -44,
+      "selected": 9031,
+      "transfers_in": 71,
+      "transfers_out": 115
     }
   ],
   "history_past": [

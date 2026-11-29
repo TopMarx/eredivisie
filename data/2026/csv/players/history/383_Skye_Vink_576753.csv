@@ -12,3 +12,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 383,94,11,2026-10-31T20:00:00Z,True,8,Go Ahead Eagles,4,0,False,9,0,0,0,0,0,0,0,0,0,0,0,1,46,622,10,35,-25
 383,104,12,2026-11-08T15:45:00Z,True,11,PSV,2,5,False,1,0,0,0,1,0,0,0,0,0,0,0,1,46,612,7,19,-12
 383,112,13,2026-11-21T17:45:00Z,False,5,FC Utrecht,2,3,False,0,0,0,0,0,0,0,0,0,0,0,0,0,45,595,10,25,-15
+383,126,14,2026-11-28T20:00:00Z,True,13,Sparta Rotterdam,2,2,False,0,0,0,0,0,0,0,0,0,0,0,0,0,45,579,3,22,-19

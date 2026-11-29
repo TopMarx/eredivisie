@@ -12,3 +12,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 260,94,11,2026-10-31T20:00:00Z,False,17,SC Cambuur,4,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,39,158,18,2,16
 260,102,12,2026-11-07T20:00:00Z,False,15,Excelsior,0,1,False,0,0,0,0,0,0,0,0,0,0,0,0,0,39,165,8,0,8
 260,114,13,2026-11-22T15:45:00Z,True,7,Fortuna Sittard,0,1,False,0,0,0,0,0,0,0,0,0,0,0,0,0,39,175,12,3,9
+260,125,14,2026-11-28T17:45:00Z,False,11,PSV,4,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,39,183,8,0,8
