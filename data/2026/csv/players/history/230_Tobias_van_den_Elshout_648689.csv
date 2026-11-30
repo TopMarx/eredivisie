@@ -12,3 +12,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 230,92,11,2026-10-31T15:30:00Z,True,7,Fortuna Sittard,1,1,False,0,0,0,0,0,0,0,0,0,0,0,0,0,46,135,0,3,-3
 230,108,12,2026-11-08T11:15:00Z,False,12,sc Heerenveen,5,3,False,0,0,0,0,0,0,0,0,0,0,0,0,0,46,133,0,2,-2
 230,113,13,2026-11-21T17:45:00Z,True,15,Excelsior,2,3,False,9,0,0,0,0,0,0,0,0,0,0,0,1,46,132,1,2,-1
+230,121,14,2026-11-29T13:30:00Z,True,1,Ajax,1,1,False,69,0,0,1,0,0,0,0,0,0,0,0,3,46,132,0,0,0
