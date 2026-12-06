@@ -13,3 +13,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 303,107,12,2026-11-08T19:00:00Z,False,5,FC Utrecht,2,3,False,68,1,0,0,2,0,0,0,0,0,0,0,7,45,71,8,1,7
 303,115,13,2026-11-21T15:30:00Z,True,11,PSV,1,4,False,69,0,0,0,4,0,0,0,0,0,0,0,2,45,90,23,3,20
 303,123,14,2026-11-29T19:00:00Z,True,4,FC Twente,0,1,False,0,0,0,0,0,0,0,0,0,0,0,0,0,45,101,14,4,10
+303,132,15,2026-12-05T17:45:00Z,False,13,Sparta Rotterdam,0,3,False,8,0,0,0,0,0,0,0,0,0,0,0,1,45,100,9,8,1
