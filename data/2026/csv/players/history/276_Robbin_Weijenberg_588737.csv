@@ -13,3 +13,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 276,102,12,2026-11-07T20:00:00Z,False,15,Excelsior,0,1,False,0,0,0,0,0,0,0,0,0,0,0,0,0,44,8,0,0,0
 276,114,13,2026-11-22T15:45:00Z,True,7,Fortuna Sittard,0,1,False,13,0,0,0,0,0,0,0,0,0,0,0,1,44,8,0,0,0
 276,125,14,2026-11-28T17:45:00Z,False,11,PSV,4,0,False,45,0,0,0,2,0,0,0,0,0,0,0,1,44,9,1,0,1
+276,131,15,2026-12-06T13:30:00Z,True,4,FC Twente,3,2,False,6,1,0,0,0,0,0,0,0,0,0,0,6,44,10,1,0,1

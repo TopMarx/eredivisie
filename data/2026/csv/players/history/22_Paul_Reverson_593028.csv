@@ -13,3 +13,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 22,106,12,2026-11-08T13:30:00Z,False,4,FC Twente,2,2,False,0,0,0,0,0,0,0,0,0,0,0,0,0,40,39,0,2,-2
 22,109,13,2026-11-22T13:30:00Z,True,16,ADO Den Haag,3,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,40,38,0,1,-1
 22,121,14,2026-11-29T13:30:00Z,False,6,Feyenoord,1,1,False,0,0,0,0,0,0,0,0,0,0,0,0,0,40,38,0,0,0
+22,129,15,2026-12-06T13:30:00Z,True,5,FC Utrecht,4,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,40,37,0,1,-1
