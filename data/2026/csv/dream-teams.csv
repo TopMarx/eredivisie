@@ -153,14 +153,25 @@ gw,14,8,184,511356,Yoann Cathline,MID,10,False
 gw,14,9,222,538779,Luciano Valente,MID,10,False
 gw,14,10,488,587537,Yannick Eduardo,FWD,12,False
 gw,14,11,196,593232,Artem Stepanov,FWD,11,False
-season,,1,434,132100,Ronald Koeman Jr.,GK,66,False
-season,,2,63,646065,Mateo Chávez,DEF,75,False
-season,,3,210,573121,Givairo Read,DEF,75,False
-season,,4,340,250676,Sergiño Dest,DEF,66,False
-season,,5,401,515937,Jacob Trenskow,MID,96,False
-season,,6,275,486465,Søren Tengstedt,MID,93,False
-season,,7,347,577717,Ruben van Bommel,MID,91,False
-season,,8,382,545713,Ilyès Hamache,MID,87,False
-season,,9,360,463414,Sven Mijnans,MID,86,False
-season,,10,129,597363,Thom van Bergen,FWD,96,True
-season,,11,130,434030,Brynjólfur Willumsson,FWD,76,False
+gw,15,1,242,88276,Luuk Koopmans,GK,9,False
+gw,15,2,24,498040,Youri Baas,DEF,11,False
+gw,15,3,23,615379,Dies Janse,DEF,10,False
+gw,15,4,506,184508,Hidde ter Avest,DEF,9,False
+gw,15,5,543,434384,Rodrigo Guth,DEF,9,False
+gw,15,6,495,635361,Clement Bischoff,MID,16,True
+gw,15,7,480,217119,Jamiro Monteiro,MID,13,False
+gw,15,8,277,422185,Mathis Suray,MID,13,False
+gw,15,9,509,177591,Julian Brandt,MID,11,False
+gw,15,10,502,488213,Tolu Arokodare,FWD,13,False
+gw,15,11,410,222699,Dylan Vente,FWD,9,False
+season,,1,434,132100,Ronald Koeman Jr.,GK,72,False
+season,,2,63,646065,Mateo Chávez,DEF,77,False
+season,,3,210,573121,Givairo Read,DEF,77,False
+season,,4,340,250676,Sergiño Dest,DEF,67,False
+season,,5,401,515937,Jacob Trenskow,MID,101,True
+season,,6,347,577717,Ruben van Bommel,MID,99,False
+season,,7,275,486465,Søren Tengstedt,MID,98,False
+season,,8,382,545713,Ilyès Hamache,MID,92,False
+season,,9,360,463414,Sven Mijnans,MID,92,False
+season,,10,129,597363,Thom van Bergen,FWD,97,False
+season,,11,130,434030,Brynjólfur Willumsson,FWD,85,False

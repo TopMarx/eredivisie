@@ -1,5 +1,21 @@
 [
   {
+    "code": 2639009,
+    "event": null,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 127,
+    "kickoff_time": null,
+    "minutes": 0,
+    "provisional_start_time": false,
+    "started": null,
+    "team_a": 15,
+    "team_a_score": null,
+    "team_h": 16,
+    "team_h_score": null,
+    "stats": []
+  },
+  {
     "code": 2638883,
     "event": 1,
     "finished": true,
@@ -21435,7 +21451,7 @@
   {
     "code": 2639016,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 133,
     "kickoff_time": "2026-12-04T19:00:00Z",
@@ -21610,7 +21626,7 @@
   {
     "code": 2639017,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 134,
     "kickoff_time": "2026-12-05T15:30:00Z",
@@ -21762,7 +21778,7 @@
   {
     "code": 2639015,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 132,
     "kickoff_time": "2026-12-05T17:45:00Z",
@@ -21934,7 +21950,7 @@
   {
     "code": 2639011,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 128,
     "kickoff_time": "2026-12-05T19:00:00Z",
@@ -22134,7 +22150,7 @@
   {
     "code": 2639012,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 130,
     "kickoff_time": "2026-12-05T20:00:00Z",
@@ -22293,7 +22309,7 @@
   {
     "code": 2639014,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 135,
     "kickoff_time": "2026-12-06T11:15:00Z",
@@ -22471,7 +22487,7 @@
   {
     "code": 2639010,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 129,
     "kickoff_time": "2026-12-06T13:30:00Z",
@@ -22638,7 +22654,7 @@
   {
     "code": 2639013,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 131,
     "kickoff_time": "2026-12-06T13:30:00Z",
@@ -22831,73 +22847,6 @@
             "element": 605
           }
         ]
-      }
-    ]
-  },
-  {
-    "code": 2639009,
-    "event": 15,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 127,
-    "kickoff_time": "2026-12-06T15:45:00Z",
-    "minutes": 0,
-    "provisional_start_time": false,
-    "started": true,
-    "team_a": 15,
-    "team_a_score": null,
-    "team_h": 16,
-    "team_h_score": null,
-    "stats": [
-      {
-        "identifier": "goals_scored",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "assists",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "penalties_saved",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "penalties_missed",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "yellow_cards",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "red_cards",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "saves",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "own_goals",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "bonus",
-        "a": [],
-        "h": []
-      },
-      {
-        "identifier": "bps",
-        "a": [],
-        "h": []
       }
     ]
   },
