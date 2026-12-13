@@ -14,3 +14,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 283,114,13,2026-11-22T15:45:00Z,True,7,Fortuna Sittard,0,1,False,76,0,0,0,1,0,0,0,0,0,0,0,2,49,237,1,6,-5
 283,125,14,2026-11-28T17:45:00Z,False,11,PSV,4,0,False,82,0,0,0,3,0,0,0,0,0,0,0,2,49,235,4,6,-2
 283,131,15,2026-12-06T13:30:00Z,True,4,FC Twente,3,2,False,87,0,0,0,2,0,0,0,1,0,0,0,1,48,238,13,10,3
+283,144,16,2026-12-12T17:45:00Z,False,12,sc Heerenveen,3,0,False,82,0,0,0,2,0,0,0,1,0,0,0,1,48,249,19,8,11

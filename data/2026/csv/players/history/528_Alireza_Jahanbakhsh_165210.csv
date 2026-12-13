@@ -13,3 +13,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 528,102,12,2026-11-07T20:00:00Z,True,8,Go Ahead Eagles,0,1,False,19,0,0,0,1,0,0,0,1,0,0,0,0,58,53,0,3,-3
 528,113,13,2026-11-21T17:45:00Z,False,6,Feyenoord,2,3,False,12,0,0,0,0,0,0,0,0,0,0,0,1,57,51,0,2,-2
 528,119,14,2026-11-28T15:30:00Z,True,14,Telstar,1,0,False,10,0,0,0,0,0,0,0,0,0,0,0,1,57,51,1,1,0
+528,141,16,2026-12-12T20:00:00Z,False,10,PEC Zwolle,0,2,False,0,0,0,0,0,0,0,0,0,0,0,0,0,57,52,1,0,1
