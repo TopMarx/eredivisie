@@ -2,7 +2,7 @@
   "team_opta_id": 539,
   "team_name": "Excelsior",
   "season": 2026,
-  "generated_at": "2026-12-13T02:36:51.057437+00:00",
+  "generated_at": "2026-12-14T02:46:03.067511+00:00",
   "players": [
     {
       "player_id": 489,
@@ -445,6 +445,46 @@
           "value": 44,
           "transfers_balance": 0,
           "selected": 31,
+          "transfers_in": 0,
+          "transfers_out": 0
+        }
+      ]
+    },
+    {
+      "player_id": 610,
+      "opta_id": 198517,
+      "first_name": "Glenn",
+      "second_name": "Bijl",
+      "web_name": "Bijl",
+      "known_name": "",
+      "position": "DEF",
+      "history": [
+        {
+          "element": 610,
+          "fixture": 141,
+          "opponent_team": 10,
+          "total_points": 5,
+          "was_home": false,
+          "kickoff_time": "2026-12-12T20:00:00Z",
+          "team_h_score": 0,
+          "team_a_score": 2,
+          "round": 16,
+          "modified": false,
+          "minutes": 66,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 1,
+          "goals_conceded": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0,
+          "value": 40,
+          "transfers_balance": 0,
+          "selected": 0,
           "transfers_in": 0,
           "transfers_out": 0
         }
