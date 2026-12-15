@@ -1,13 +1,13 @@
 player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_id,team_name,team_short_name,element_type,position,status,news,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,total_points,now_cost,selected_by_percent
 20,229595,Maarten,Paes,Paes,,1,215,Ajax,AJA,1,GK,a,,450,0,0,2,3,0,1,0,1,0,16,2,29,48,1.4
-21,596599,Joeri,Heerkens,Heerkens,,1,215,Ajax,AJA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
+21,596599,Joeri,Heerkens,Heerkens,,1,215,Ajax,AJA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,42,0.0
 22,593028,Paul,Reverson,Reverson,,1,215,Ajax,AJA,1,GK,u,Verhuurd aan De Graafschap,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
 23,615379,Dies,Janse,Janse,,1,215,Ajax,AJA,2,DEF,a,,485,0,1,2,5,1,0,0,1,0,0,2,20,54,0.8
-24,498040,Youri,Baas,Baas,,1,215,Ajax,AJA,2,DEF,a,,1252,1,1,4,14,0,0,0,3,0,0,8,56,65,14.3
+24,498040,Youri,Baas,Baas,,1,215,Ajax,AJA,2,DEF,a,,1252,1,1,4,14,0,0,0,3,0,0,8,56,65,14.4
 25,565013,Anton,Gaaei,Gaaei,,1,215,Ajax,AJA,2,DEF,a,,478,0,0,1,7,0,0,0,2,0,0,0,11,53,3.1
 26,477625,Lucas,Rosa,Rosa,,1,215,Ajax,AJA,2,DEF,a,,1033,0,2,4,11,0,0,0,4,0,0,4,43,54,3.7
 27,650530,Jorthy,Mokio,Mokio,,1,215,Ajax,AJA,3,MID,i,Kuitbeenblessure,923,4,2,3,13,0,0,0,2,0,0,4,54,60,1.4
-28,222702,Owen,Wijndal,Wijndal,,1,215,Ajax,AJA,2,DEF,i,Knieblessure,673,0,1,3,8,0,0,0,1,0,0,0,28,47,1.5
+28,222702,Owen,Wijndal,Wijndal,,1,215,Ajax,AJA,2,DEF,i,Knieblessure,673,0,1,3,8,0,0,0,1,0,0,0,28,47,1.4
 29,210906,Ko,Itakura,Itakura,,1,215,Ajax,AJA,2,DEF,u,Vertrokken naar Borussia Mönchengladbach,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0.6
 30,240992,Josip,Sutalo,Sutalo,,1,215,Ajax,AJA,2,DEF,u,Vertrokken naar Lazio,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0.4
 31,624879,Aaron,Bouwman,Bouwman,,1,215,Ajax,AJA,2,DEF,a,,1001,1,0,5,10,0,0,0,2,0,0,0,43,56,4.0
@@ -32,9 +32,9 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 51,593012,Don-Angelo,Konadu,Konadu,,1,215,Ajax,AJA,4,FWD,u,Verhuurd aan Lommel SK,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.2
 487,478011,Marcos Leonardo,Santos Almeida,M. Leonardo,,1,215,Ajax,AJA,4,FWD,d,Bovenbeenblessure,274,1,1,0,4,0,0,0,0,0,0,0,18,112,2.2
 492,650643,Mohamed,Abdalla,Abdalla,,1,215,Ajax,AJA,3,MID,a,,2,0,0,0,0,0,0,0,0,0,0,0,1,43,0.1
-502,488213,Tolu,Arokodare,Tolu,,1,215,Ajax,AJA,4,FWD,a,,916,9,3,4,10,0,0,0,1,0,0,12,82,92,37.8
-509,177591,Julian,Brandt,Brandt,,1,215,Ajax,AJA,3,MID,a,,942,9,3,3,12,0,0,0,1,0,0,14,95,99,28.8
-516,77318,Marc,ter Stegen,Ter Stegen,,1,215,Ajax,AJA,1,GK,i,Blessure,990,0,0,3,14,0,1,0,0,0,34,8,50,55,20.5
+502,488213,Tolu,Arokodare,Tolu,,1,215,Ajax,AJA,4,FWD,a,,916,9,3,4,10,0,0,0,1,0,0,12,82,92,37.7
+509,177591,Julian,Brandt,Brandt,,1,215,Ajax,AJA,3,MID,a,,942,9,3,3,12,0,0,0,1,0,0,14,95,99,29.0
+516,77318,Marc,ter Stegen,Ter Stegen,,1,215,Ajax,AJA,1,GK,i,Blessure,990,0,0,3,14,0,1,0,0,0,34,8,50,55,20.3
 541,669937,Jofre,Torrents,Torrents,,1,215,Ajax,AJA,2,DEF,a,,15,0,0,0,0,0,0,0,0,0,0,0,2,46,0.0
 551,194282,Viktor,Tsygankov,Tsygankov,,1,215,Ajax,AJA,3,MID,a,,268,1,1,0,5,0,0,0,0,0,0,0,16,84,0.0
 557,172912,Sofyan,Amrabat,S. Amrabat,,1,215,Ajax,AJA,3,MID,a,,777,0,0,2,10,0,0,0,0,0,0,0,21,62,0.1
@@ -53,7 +53,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 62,576739,Elijah,Dijkstra,Dijkstra,,2,313,AZ,AZ,2,DEF,a,,1276,0,1,4,17,0,0,0,1,0,0,5,51,51,24.9
 63,646065,Mateo,Chávez,Chávez,,2,313,AZ,AZ,2,DEF,a,,1181,3,5,3,17,0,0,0,2,0,0,9,77,59,38.5
 65,622188,Rion,Ichihara,Ichihara,,2,313,AZ,AZ,2,DEF,a,,10,0,0,0,0,0,0,0,0,0,0,0,1,43,0.0
-66,219262,Peer,Koopmeiners,Koopmeiners,,2,313,AZ,AZ,3,MID,a,,1434,1,2,3,21,0,0,0,3,0,0,4,47,65,4.8
+66,219262,Peer,Koopmeiners,Koopmeiners,,2,313,AZ,AZ,3,MID,a,,1434,1,2,3,21,0,0,0,3,0,0,4,47,64,4.8
 67,85654,Jordy,Clasie,Clasie,,2,313,AZ,AZ,3,MID,a,,594,2,0,1,12,0,0,0,1,0,0,5,33,60,0.3
 68,568188,Kees,Smit,Smit,,2,313,AZ,AZ,3,MID,i,Blessure,369,0,2,2,2,0,0,0,0,0,0,0,18,73,7.4
 69,438251,Ibrahim,Sadiq,Sadiq,,2,313,AZ,AZ,3,MID,u,Vertrokken naar Colorado Rapids,0,0,0,0,0,0,0,0,0,0,0,0,0,69,0.3
@@ -68,7 +68,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 80,560374,Lewis,Schouten,Schouten,,2,313,AZ,AZ,3,MID,i,Hamstringblessure,984,1,0,3,13,0,0,0,2,0,0,3,31,49,0.9
 81,672422,Bendegúz,Kovács,Kovács,,2,313,AZ,AZ,4,FWD,a,,134,0,1,0,2,0,0,0,0,0,0,0,12,48,0.4
 82,447235,Troy,Parrott,Parrott,,2,313,AZ,AZ,4,FWD,u,Vertrokken naar Real Betis,33,0,1,0,0,0,0,0,0,0,0,0,4,99,2.3
-83,563877,Mexx,Meerdink,Meerdink,,2,313,AZ,AZ,4,FWD,a,,1299,7,3,3,20,0,0,1,0,0,0,12,77,89,33.4
+83,563877,Mexx,Meerdink,Meerdink,,2,313,AZ,AZ,4,FWD,a,,1299,7,3,3,20,0,0,1,0,0,0,12,77,89,33.2
 84,441441,Jizz,Hornkamp,Hornkamp,,2,313,AZ,AZ,4,FWD,i,Blessure,76,2,0,0,1,0,0,0,0,0,0,3,14,68,0.5
 118,520262,Stije,Resink,Resink,,2,313,AZ,AZ,3,MID,i,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,68,0.1
 218,235628,Calvin,Stengs,Stengs,,2,313,AZ,AZ,3,MID,a,,755,2,3,2,10,1,0,0,1,0,0,2,42,59,2.7
@@ -84,7 +84,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 111,497264,Rijk,Janse,Janse,,3,425,FC Groningen,GRO,1,GK,i,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.4
 112,633744,Wouter,Prins,Prins,,3,425,FC Groningen,GRO,2,DEF,a,,800,0,0,2,21,0,0,0,2,0,0,0,22,50,0.4
 113,538777,Thijmen,Blokzijl,Blokzijl,,3,425,FC Groningen,GRO,2,DEF,a,,1440,0,2,1,38,1,0,0,0,0,0,0,27,54,13.8
-114,428920,Marco,Rente,Rente,,3,425,FC Groningen,GRO,2,DEF,a,,584,2,2,1,19,0,0,0,1,0,0,3,34,53,5.9
+114,428920,Marco,Rente,Rente,,3,425,FC Groningen,GRO,2,DEF,a,,584,2,2,1,19,0,0,0,1,0,0,3,34,53,5.8
 115,646652,Sven,Bouland,Bouland,,3,425,FC Groningen,GRO,2,DEF,u,Vertrokken naar MVV,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
 116,639577,Tyrique,Mercera,Mercera,,3,425,FC Groningen,GRO,2,DEF,a,,106,0,0,0,6,0,0,0,0,0,0,0,4,49,0.1
 117,649808,Elvis,van der Laan,Van der Laan,,3,425,FC Groningen,GRO,2,DEF,a,,171,0,0,0,2,0,0,0,0,0,0,0,5,40,0.7
@@ -96,37 +96,37 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 124,592436,Travis,Hernes,Hernes,,3,425,FC Groningen,GRO,3,MID,i,Knieblessure,49,0,0,0,0,0,0,0,1,0,0,0,5,48,0.0
 125,703855,Jismerai,Dillema,Dillema,,3,425,FC Groningen,GRO,3,MID,a,,11,0,0,0,3,0,0,0,0,0,0,0,2,43,0.1
 126,727095,Ryan,Metu,Metu,,3,425,FC Groningen,GRO,3,MID,a,,44,0,0,0,3,0,0,0,0,0,0,0,5,43,0.1
-127,576754,Tygo,Land,Land,,3,425,FC Groningen,GRO,3,MID,a,,784,2,1,0,19,0,0,0,1,0,0,1,37,53,2.8
+127,576754,Tygo,Land,Land,,3,425,FC Groningen,GRO,3,MID,a,,784,2,1,0,19,0,0,0,1,0,0,1,37,52,2.8
 128,209604,Pelle,Clement,Clement,,3,425,FC Groningen,GRO,3,MID,a,,1360,0,4,2,34,0,0,0,1,0,0,2,46,58,0.3
-129,597363,Thom,van Bergen,Van Bergen,,3,425,FC Groningen,GRO,4,FWD,a,,1418,12,5,1,37,0,0,1,2,0,0,22,113,84,44.7
-130,434030,Brynjólfur,Willumsson,Willumsson,,3,425,FC Groningen,GRO,4,FWD,a,,1272,12,1,2,34,0,0,0,1,0,0,16,97,71,20.5
+129,597363,Thom,van Bergen,Van Bergen,,3,425,FC Groningen,GRO,4,FWD,a,,1418,12,5,1,37,0,0,1,2,0,0,22,113,84,45.0
+130,434030,Brynjólfur,Willumsson,Willumsson,,3,425,FC Groningen,GRO,4,FWD,a,,1272,12,1,2,34,0,0,0,1,0,0,16,97,72,20.8
 131,192382,Oskar,Zawada,Zawada,,3,425,FC Groningen,GRO,4,FWD,a,,96,0,1,0,3,0,0,0,0,0,0,0,10,57,0.2
 132,644574,Nils,Eggens,Eggens,,3,425,FC Groningen,GRO,4,FWD,a,,78,1,0,0,3,0,0,0,0,0,0,0,14,44,0.6
 493,658130,Nikolas,Brandis,Brandis,,3,425,FC Groningen,GRO,2,DEF,d,Ziek,46,0,0,0,1,0,0,0,0,0,0,0,3,48,0.0
 507,616925,Malcolm,Jeng,Jeng,,3,425,FC Groningen,GRO,2,DEF,i,Achillespeesblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
 518,673549,Alvin,Nordin,Nordin,,3,425,FC Groningen,GRO,3,MID,a,,17,0,0,0,2,0,0,0,0,0,0,0,3,48,0.0
-537,506214,Jacob,Ondrejka,Ondrejka,,3,425,FC Groningen,GRO,3,MID,a,,691,4,2,1,16,0,0,0,1,0,0,5,52,63,0.1
+537,506214,Jacob,Ondrejka,Ondrejka,,3,425,FC Groningen,GRO,3,MID,a,,691,4,2,1,16,0,0,0,1,0,0,5,52,63,0.2
 538,485123,Márk,Csinger,Csinger,,3,425,FC Groningen,GRO,2,DEF,d,Blessure,883,0,0,1,24,0,0,0,2,0,0,1,16,50,0.0
 583,232566,Pelle,Boevink,Boevink,,3,425,FC Groningen,GRO,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 588,742190,Jahelille,Hall,Hall,,3,425,FC Groningen,GRO,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 589,742188,Jesper,Mosselaar,Mosselaar,,3,425,FC Groningen,GRO,2,DEF,d,Blessure,1,0,0,0,0,0,0,0,0,0,0,0,1,40,0.0
 599,170135,Hans,Hateboer,Hateboer,,3,425,FC Groningen,GRO,2,DEF,a,,725,0,1,0,22,0,0,0,1,1,0,0,8,50,0.2
-133,84164,Lars,Unnerstall,Unnerstall,,4,324,FC Twente,TWE,1,GK,i,Rugblessure,540,0,0,2,6,0,0,0,0,0,16,0,20,49,4.3
+133,84164,Lars,Unnerstall,Unnerstall,,4,324,FC Twente,TWE,1,GK,i,Rugblessure,540,0,0,2,6,0,0,0,0,0,16,0,20,49,4.2
 134,436493,Issam,El Maach,El Maach,,4,324,FC Twente,TWE,1,GK,u,Contract ontbonden,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
 135,668057,Yannick,Gerritsen,Gerritsen,,4,324,FC Twente,TWE,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
 136,38989,Remko,Pasveer,Pasveer,,4,324,FC Twente,TWE,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.4
 138,576740,Juliën,Mesbahi,Mesbahi,,4,324,FC Twente,TWE,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
-139,463005,Bart,van Rooij,Van Rooij,,4,324,FC Twente,TWE,2,DEF,i,Blessure,1210,0,1,5,13,0,0,0,1,0,0,7,53,65,22.4
+139,463005,Bart,van Rooij,Van Rooij,,4,324,FC Twente,TWE,2,DEF,i,Blessure,1210,0,1,5,13,0,0,0,1,0,0,7,53,65,22.2
 140,521064,Max,Bruns,Bruns,,4,324,FC Twente,TWE,2,DEF,i,Blessure,455,0,1,2,6,0,0,0,1,0,0,0,19,43,0.6
 141,521880,Stav,Lemkin,Lemkin,,4,324,FC Twente,TWE,2,DEF,a,,106,0,0,0,2,0,0,0,0,0,0,0,3,48,0.3
 142,499139,Guilherme,Peixoto,Peixoto,,4,324,FC Twente,TWE,2,DEF,u,Verhuurd aan Roda JC,26,0,0,0,1,0,0,0,0,0,0,0,2,44,0.0
 143,109236,Robin,Pröpper,Pröpper,,4,324,FC Twente,TWE,2,DEF,a,,1177,2,0,3,15,0,0,0,3,0,0,5,50,54,9.8
-144,636868,Ruud,Nijstad,Nijstad,,4,324,FC Twente,TWE,2,DEF,i,Knieblessure,1125,1,0,4,12,0,0,0,1,0,0,2,44,55,8.4
+144,636868,Ruud,Nijstad,Nijstad,,4,324,FC Twente,TWE,2,DEF,i,Knieblessure,1125,1,0,4,12,0,0,0,1,0,0,2,44,55,8.3
 145,721209,Bjorn,Titulaer,Titulaer,,4,324,FC Twente,TWE,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
-146,588756,Aske,Adelgaard,Adelgaard,,4,324,FC Twente,TWE,2,DEF,i,Blessure,984,0,1,5,11,0,0,0,0,0,0,6,49,54,3.2
+146,588756,Aske,Adelgaard,Adelgaard,,4,324,FC Twente,TWE,2,DEF,i,Blessure,984,0,1,5,11,0,0,0,0,0,0,6,49,54,3.1
 147,616386,Krzysztof,Kurowski,Kurowski,,4,324,FC Twente,TWE,2,DEF,a,,13,0,1,0,1,0,0,0,0,0,0,0,4,43,0.0
 148,584447,Sondre,Ørjasæter,Ørjasæter,,4,324,FC Twente,TWE,3,MID,a,,968,3,7,4,12,0,0,0,1,0,0,8,71,70,13.9
-149,550822,Daouda,Weidmann,Weidmann,,4,324,FC Twente,TWE,3,MID,a,,1001,3,4,3,14,0,0,0,1,1,0,11,61,53,9.3
+149,550822,Daouda,Weidmann,Weidmann,,4,324,FC Twente,TWE,3,MID,a,,1001,3,4,3,14,0,0,0,1,1,0,11,61,53,9.2
 150,102228,Marko,Pjaca,Pjaca,,4,324,FC Twente,TWE,3,MID,a,,628,4,0,1,9,0,0,0,0,0,0,0,41,61,0.3
 151,450043,Mathias,Kjølø,Kjølø,,4,324,FC Twente,TWE,3,MID,u,Vertrokken naar Rosenborg BK,22,0,0,0,0,0,0,0,0,0,0,0,1,49,0.1
 152,223345,Taylor,Booth,Booth,,4,324,FC Twente,TWE,3,MID,u,Verhuurd aan Real Salt Lake City,0,0,0,0,0,0,0,0,0,0,0,0,0,55,0.1
@@ -140,7 +140,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 161,581797,Sayfallah,Ltaief,Ltaief,,4,324,FC Twente,TWE,3,MID,u,Vertrokken naar KS Cracovia SA,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
 162,465996,Naci,Ünüvar,Ünüvar,,4,324,FC Twente,TWE,3,MID,i,Blessure,0,0,0,0,0,0,0,0,0,0,0,0,0,53,0.3
 163,647148,Lucas,Vennegoor of Hesselink,Vennegoor of Hesselink,,4,324,FC Twente,TWE,4,FWD,a,,160,1,0,0,0,0,0,0,0,0,0,0,15,48,1.4
-165,120202,Wout,Weghorst,Weghorst,,4,324,FC Twente,TWE,4,FWD,i,Blessure,1276,9,4,5,16,0,0,1,3,0,0,6,79,86,16.6
+165,120202,Wout,Weghorst,Weghorst,,4,324,FC Twente,TWE,4,FWD,i,Blessure,1276,9,4,5,16,0,0,1,3,0,0,6,79,86,16.2
 233,488355,Ramiz,Zerrouki,Zerrouki,,4,324,FC Twente,TWE,3,MID,a,,1336,3,2,5,16,0,0,0,3,0,0,4,57,69,2.5
 337,194122,Joël,Drommel,Drommel,,4,324,FC Twente,TWE,1,GK,a,,810,0,2,3,10,0,0,0,0,0,17,3,38,49,7.7
 358,633740,Jordy,Bawuah,Bawuah,,4,324,FC Twente,TWE,3,MID,a,,90,1,1,0,1,0,0,0,0,0,0,0,13,43,0.1
@@ -172,10 +172,10 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 189,636869,Jaygo,van Ommeren,Van Ommeren,,5,325,FC Utrecht,UTR,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 191,550451,Oualid,Agougil,Agougil,,5,325,FC Utrecht,UTR,3,MID,a,,362,0,1,0,7,0,0,0,1,0,0,2,14,44,0.0
 192,684169,Björn,Menzo,Menzo,,5,325,FC Utrecht,UTR,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
-193,500032,Ángel,Alarcón,Alarcón,,5,325,FC Utrecht,UTR,3,MID,a,,802,4,1,1,22,0,0,0,1,0,0,3,47,73,2.4
+193,500032,Ángel,Alarcón,Alarcón,,5,325,FC Utrecht,UTR,3,MID,a,,802,4,1,1,22,0,0,0,1,0,0,3,47,73,2.3
 194,627583,Emmanuel,Chigozie Owen,Chigozie Owen,,5,325,FC Utrecht,UTR,3,MID,a,,6,0,0,0,3,0,0,0,0,0,0,0,1,48,0.0
 195,577636,Miliano,Jonathans,Jonathans,,5,325,FC Utrecht,UTR,3,MID,i,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.0
-196,593232,Artem,Stepanov,Stepanov,,5,325,FC Utrecht,UTR,4,FWD,a,,779,8,0,1,28,0,0,0,3,0,0,8,57,75,7.6
+196,593232,Artem,Stepanov,Stepanov,,5,325,FC Utrecht,UTR,4,FWD,a,,779,8,0,1,28,0,0,0,3,0,0,8,57,75,7.5
 197,472094,David,Min,Min,,5,325,FC Utrecht,UTR,4,FWD,u,Verhuurd aan Arminia Bielefeld,78,0,0,0,3,0,0,0,0,0,0,0,3,59,0.8
 198,432717,Noah,Ohio,Ohio,,5,325,FC Utrecht,UTR,4,FWD,i,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,53,0.5
 405,167720,Joris,van Overeem,Van Overeem,,5,325,FC Utrecht,UTR,3,MID,a,,934,0,3,1,23,0,0,0,2,0,0,2,31,62,2.1
@@ -200,13 +200,13 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 211,229707,Jordan,Lotomba,Lotomba,,6,198,Feyenoord,FEY,2,DEF,u,Vertrokken naar Celtic,34,0,1,0,1,0,0,0,0,0,0,0,5,49,0.1
 212,208748,Mats,Deijl,Deijl,,6,198,Feyenoord,FEY,2,DEF,a,,25,0,0,0,0,0,0,0,0,0,0,0,2,51,3.0
 213,441273,Neraysho,Kasanwirjo,Kasanwirjo,,6,198,Feyenoord,FEY,2,DEF,u,Vertrokken naar SK Brann,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.1
-214,465677,Mika,Mármol,Mármol,,6,198,Feyenoord,FEY,2,DEF,a,,1401,1,3,4,28,0,0,0,0,0,0,3,56,57,10.2
+214,465677,Mika,Mármol,Mármol,,6,198,Feyenoord,FEY,2,DEF,a,,1401,1,3,4,28,0,0,0,0,0,0,3,56,57,10.1
 215,455605,In-Beom,Hwang,Hwang,,6,198,Feyenoord,FEY,3,MID,u,Vertrokken naar FC Porto,0,0,0,0,0,0,0,0,0,0,0,0,0,65,0.0
 216,243505,Jakub,Moder,Moder,,6,198,Feyenoord,FEY,3,MID,a,,116,1,0,0,6,0,0,0,1,0,0,0,8,69,0.1
 217,582587,Thijs,Kraaijeveld,Kraaijeveld,,6,198,Feyenoord,FEY,3,MID,a,,473,0,0,1,10,0,0,0,0,0,0,0,17,42,1.3
 220,482257,Oussama,Targhalline,Targhalline,,6,198,Feyenoord,FEY,3,MID,d,Uitgevallen met een blessure,901,0,1,3,14,0,0,0,2,0,0,0,28,62,0.5
 221,460855,Sem,Steijn,Steijn,,6,198,Feyenoord,FEY,3,MID,a,,367,4,1,0,11,0,0,0,1,0,0,2,35,101,0.6
-222,538779,Luciano,Valente,Valente,,6,198,Feyenoord,FEY,3,MID,a,,1273,6,2,4,21,0,0,0,0,0,0,11,82,82,26.5
+222,538779,Luciano,Valente,Valente,,6,198,Feyenoord,FEY,3,MID,a,,1273,6,2,4,21,0,0,0,0,0,0,11,82,81,26.2
 223,218378,Luka,Ivanusec,Ivanusec,,6,198,Feyenoord,FEY,3,MID,u,Contract ontbonden,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.0
 224,581136,Anis,Hadj Moussa,Hadj Moussa,,6,198,Feyenoord,FEY,3,MID,a,,1244,8,2,4,24,0,0,0,2,0,0,10,86,112,6.9
 226,556187,Leo,Sauer,Sauer,,6,198,Feyenoord,FEY,3,MID,u,Vertrokken naar VfB Stuttgart,0,0,0,0,0,0,0,0,0,0,0,0,0,75,0.2
@@ -222,7 +222,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 237,451341,Ayase,Ueda,Ueda,,6,198,Feyenoord,FEY,4,FWD,u,Vertrokken naar Lille,305,3,1,2,4,0,0,0,0,0,0,2,25,120,4.8
 238,615392,Shaqueel,van Persie,Van Persie,,6,198,Feyenoord,FEY,4,FWD,a,,219,0,0,0,4,0,0,0,0,0,0,0,11,57,9.2
 239,477682,Casper,Tengstedt,Tengstedt,,6,198,Feyenoord,FEY,4,FWD,u,Vertrokken naar Toulouse FC,0,0,0,0,0,0,0,0,0,0,0,0,0,74,0.2
-240,547218,Nacho,Ferri,Ferri,,6,198,Feyenoord,FEY,4,FWD,a,,927,7,4,4,19,0,0,1,1,0,0,4,66,85,8.9
+240,547218,Nacho,Ferri,Ferri,,6,198,Feyenoord,FEY,4,FWD,a,,927,7,4,4,19,0,0,1,1,0,0,4,66,84,8.7
 485,513429,Tjark,Ernst,Ernst,,6,198,Feyenoord,FEY,1,GK,a,,1170,0,0,4,20,0,0,0,0,0,36,0,42,52,2.3
 526,669858,Tijme,Wessels,Wessels,,6,198,Feyenoord,FEY,2,DEF,i,Knieblessure,18,0,0,0,0,0,0,0,0,0,0,0,1,39,0.0
 540,484406,Javi,López,López,,6,198,Feyenoord,FEY,2,DEF,a,,640,1,0,1,14,0,0,0,2,0,0,1,21,52,0.3
@@ -230,11 +230,11 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 572,200641,Reiss,Nelson,Nelson,,6,198,Feyenoord,FEY,3,MID,a,,125,0,0,0,3,0,0,0,0,0,0,0,5,71,0.0
 585,687190,Jerayno,Schaken,Schaken,,6,198,Feyenoord,FEY,3,MID,a,,127,1,1,0,5,0,0,0,0,0,0,0,13,43,0.1
 608,655494,Theodoros,Delianidis,Delianidis,,6,198,Feyenoord,FEY,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
-219,574369,Shiloh,'t Zand,'t Zand,,7,316,Fortuna Sittard,FOR,3,MID,a,,1206,2,2,4,17,0,0,0,5,0,0,5,49,45,1.4
+219,574369,Shiloh,'t Zand,'t Zand,,7,316,Fortuna Sittard,FOR,3,MID,s,Geschorst t/m speelronde 17 (19 dec.),1206,2,2,4,17,0,0,0,5,0,0,5,49,45,1.4
 241,93687,Mattijs,Branderhorst,Branderhorst,,7,316,Fortuna Sittard,FOR,1,GK,a,,1080,0,0,2,20,0,1,0,0,0,52,2,44,50,3.2
 242,88276,Luuk,Koopmans,Koopmans,,7,316,Fortuna Sittard,FOR,1,GK,a,,360,0,0,2,3,0,0,0,0,0,22,5,25,44,0.4
 243,656329,Ramazan,Bayram,Bayram,,7,316,Fortuna Sittard,FOR,1,GK,i,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
-244,504750,Justin,Hubner,Hubner,,7,316,Fortuna Sittard,FOR,2,DEF,i,Blessure,1350,1,0,4,22,1,0,0,3,0,0,6,44,45,2.1
+244,504750,Justin,Hubner,Hubner,,7,316,Fortuna Sittard,FOR,2,DEF,i,Blessure,1350,1,0,4,22,1,0,0,3,0,0,6,44,45,2.0
 245,441297,Syb,van Ottele,Van Ottele,,7,316,Fortuna Sittard,FOR,2,DEF,a,,1004,0,0,2,16,0,0,0,2,0,0,1,30,45,0.3
 246,475560,Jasper,Dahlhaus,Dahlhaus,,7,316,Fortuna Sittard,FOR,2,DEF,a,,1062,0,2,3,17,0,0,0,1,0,0,1,38,45,1.5
 247,52980,Ivo,Pinto,Pinto,,7,316,Fortuna Sittard,FOR,2,DEF,a,,1324,0,1,3,23,0,0,0,1,0,0,1,36,45,1.5
@@ -253,15 +253,15 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 476,554214,Siebe,Wylin,Wylin,,7,316,Fortuna Sittard,FOR,2,DEF,a,,308,0,0,0,7,0,0,0,0,0,0,0,11,45,0.0
 477,443609,Ole,Romeny,Romeny,,7,316,Fortuna Sittard,FOR,4,FWD,i,Enkelblessure,356,1,0,0,9,0,0,0,0,1,0,1,11,64,1.5
 486,546734,Nick,de Groot,De Groot,,7,316,Fortuna Sittard,FOR,2,DEF,a,,260,0,0,1,6,0,0,0,1,0,0,0,16,43,0.1
-494,499036,Anthony,Descotte,Descotte,,7,316,Fortuna Sittard,FOR,4,FWD,a,,1060,6,0,3,16,0,0,0,1,0,0,10,59,61,3.0
+494,499036,Anthony,Descotte,Descotte,,7,316,Fortuna Sittard,FOR,4,FWD,a,,1060,6,0,3,16,0,0,0,1,0,0,10,59,61,2.9
 533,620072,Kaylen,Reitmaier,Reitmaier,,7,316,Fortuna Sittard,FOR,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
-543,434384,Rodrigo,Guth,Guth,Rodrigo Guth,7,316,Fortuna Sittard,FOR,2,DEF,a,,1024,1,1,4,15,1,0,0,2,0,0,9,49,50,0.8
+543,434384,Rodrigo,Guth,Guth,Rodrigo Guth,7,316,Fortuna Sittard,FOR,2,DEF,a,,1024,1,1,4,15,1,0,0,2,0,0,9,49,50,0.9
 590,750137,David,Stockbrink,Stockbrink,,7,316,Fortuna Sittard,FOR,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 591,748279,Kevin,van Burgsteden,Van Burgsteden,,7,316,Fortuna Sittard,FOR,2,DEF,a,,1,0,0,0,1,0,0,0,0,0,0,0,1,40,0.0
 603,167432,Daley,Sinkgraven,Sinkgraven,,7,316,Fortuna Sittard,FOR,2,DEF,a,,76,0,0,0,1,0,0,0,0,0,0,0,5,40,0.2
 260,566401,Nando,Verdoni,Verdoni,,8,734,Go Ahead Eagles,GAE,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.3
 261,86822,Nick,Marsman,Marsman,,8,734,Go Ahead Eagles,GAE,1,GK,d,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.3
-262,198242,Kjetil,Haug,Haug,,8,734,Go Ahead Eagles,GAE,1,GK,a,,900,0,0,0,23,0,0,0,0,0,27,0,18,42,2.4
+262,198242,Kjetil,Haug,Haug,,8,734,Go Ahead Eagles,GAE,1,GK,a,,900,0,0,0,23,0,0,0,0,0,27,0,18,42,2.3
 263,211559,Gerrit,Nauber,Nauber,,8,734,Go Ahead Eagles,GAE,2,DEF,a,,18,0,1,0,0,0,0,0,1,0,0,0,5,49,0.0
 264,208365,Joris,Kramer,Kramer,,8,734,Go Ahead Eagles,GAE,2,DEF,a,,1440,0,0,1,37,0,0,0,2,0,0,3,23,53,5.2
 265,491278,Dean,James,James,,8,734,Go Ahead Eagles,GAE,2,DEF,d,Knieblessure,802,0,2,0,20,0,0,0,1,0,0,0,19,52,3.1
@@ -273,7 +273,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 271,533713,Tomas,Galvez,Galvez,,8,734,Go Ahead Eagles,GAE,2,DEF,a,,244,0,1,1,7,0,0,0,2,0,0,0,13,48,0.1
 272,699925,Yassir,Salah Rahmouni,Salah Rahmouni,,8,734,Go Ahead Eagles,GAE,3,MID,a,,634,0,0,1,18,0,0,0,2,0,0,0,18,47,0.0
 274,449414,Evert,Linthorst,Linthorst,,8,734,Go Ahead Eagles,GAE,3,MID,a,,949,1,1,0,26,0,0,0,0,0,0,2,33,54,0.4
-275,486465,Søren,Tengstedt,Tengstedt,,8,734,Go Ahead Eagles,GAE,3,MID,a,,1347,9,3,1,33,0,0,0,1,0,0,14,100,74,33.4
+275,486465,Søren,Tengstedt,Tengstedt,,8,734,Go Ahead Eagles,GAE,3,MID,a,,1347,9,3,1,33,0,0,0,1,0,0,14,100,74,33.3
 276,588737,Robbin,Weijenberg,Weijenberg,,8,734,Go Ahead Eagles,GAE,3,MID,a,,153,1,0,0,5,0,0,0,0,0,0,0,11,44,0.0
 277,422185,Mathis,Suray,Suray,,8,734,Go Ahead Eagles,GAE,3,MID,a,,1329,4,5,1,32,0,0,0,0,0,0,3,71,67,5.9
 278,505422,Oskar,Sivertsen,Sivertsen,,8,734,Go Ahead Eagles,GAE,3,MID,a,,296,0,2,0,12,0,0,0,0,0,0,0,20,55,0.0
@@ -288,7 +288,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 592,722367,Dani,Tijman,Tijman,,8,734,Go Ahead Eagles,GAE,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 593,730497,Thomas,Hulleman,Hulleman,,8,734,Go Ahead Eagles,GAE,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 605,72162,Jasper,Cillessen,Cillessen,,8,734,Go Ahead Eagles,GAE,1,GK,a,,540,0,0,1,14,0,0,0,0,0,16,0,14,45,0.3
-36,497857,Ahmetcan,Kaplan,Kaplan,,9,320,N.E.C.,NEC,2,DEF,a,,703,0,1,2,12,1,0,0,3,0,0,3,20,49,0.2
+36,497857,Ahmetcan,Kaplan,Kaplan,,9,320,N.E.C.,NEC,2,DEF,a,,703,0,1,2,12,1,0,0,3,0,0,3,20,49,0.3
 286,490731,Gonzalo,Crettaz,Crettaz,,9,320,N.E.C.,NEC,1,GK,a,,1215,0,0,2,21,0,0,0,0,0,27,0,34,48,6.9
 287,593016,Freek,Entius,Entius,,9,320,N.E.C.,NEC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.3
 288,469265,Brayann,Pereira,Pereira,,9,320,N.E.C.,NEC,2,DEF,u,Vertrokken naar West Bromwich Albion FC,190,0,0,0,3,0,0,0,1,0,0,0,3,50,0.4
@@ -297,11 +297,11 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 291,76623,Bram,Nuytinck,Nuytinck,,9,320,N.E.C.,NEC,2,DEF,i,Blessure,249,0,0,0,5,0,0,0,0,0,0,0,6,44,0.1
 292,568125,Deveron,Fonville,Fonville,,9,320,N.E.C.,NEC,2,DEF,a,,758,0,1,2,15,0,0,0,0,0,0,2,26,49,4.7
 293,223203,Perr,Schuurs,Schuurs,,9,320,N.E.C.,NEC,2,DEF,i,Hamstringblessure,306,2,2,0,6,0,0,0,0,0,0,1,28,54,0.9
-294,565011,Tobias,Storm,Storm,,9,320,N.E.C.,NEC,2,DEF,i,Blessure,858,0,0,0,15,0,0,0,2,0,0,0,15,43,2.0
+294,565011,Tobias,Storm,Storm,,9,320,N.E.C.,NEC,2,DEF,i,Blessure,858,0,0,0,15,0,0,0,2,0,0,0,15,42,2.0
 295,685672,Yousri,Sbai,Sbai,,9,320,N.E.C.,NEC,2,DEF,u,Verhuurd aan Jong FC Utrecht,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.2
-299,55882,Tjaronn,Chery,Chery,,9,320,N.E.C.,NEC,3,MID,i,Blessure,1020,4,2,0,22,0,0,0,0,0,0,6,56,76,17.1
+299,55882,Tjaronn,Chery,Chery,,9,320,N.E.C.,NEC,3,MID,i,Blessure,1020,4,2,0,22,0,0,0,0,0,0,6,56,76,17.0
 300,703749,Sam,de Laat,De Laat,,9,320,N.E.C.,NEC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.1
-301,552034,Noé,Lebreton,Lebreton,,9,320,N.E.C.,NEC,3,MID,a,,1219,2,2,2,25,0,0,0,4,0,0,6,50,67,3.5
+301,552034,Noé,Lebreton,Lebreton,,9,320,N.E.C.,NEC,3,MID,a,,1219,2,2,2,25,0,0,0,4,0,0,6,50,67,3.6
 302,458683,Darko,Nejasmic,Nejašmić,,9,320,N.E.C.,NEC,3,MID,i,Ondergaat keeloperatie,1155,1,2,3,22,0,0,0,0,0,0,3,44,64,2.3
 303,623206,Kevin,Kers,Kers,,9,320,N.E.C.,NEC,3,MID,a,,547,2,0,0,15,0,0,0,0,0,0,0,27,45,0.2
 304,489855,Isak,Hansen-Aarøen,Hansen-Aarøen,,9,320,N.E.C.,NEC,3,MID,a,,155,0,0,0,3,0,0,0,1,0,0,0,4,49,0.1
@@ -309,7 +309,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 307,711438,Merijn,van de Wiel,Van de Wiel,,9,320,N.E.C.,NEC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
 308,664261,Adam,Tahaui,Tahaui,,9,320,N.E.C.,NEC,3,MID,a,,578,2,0,2,6,0,0,0,0,0,0,5,34,57,0.2
 309,223707,Koki,Ogawa,Ogawa,,9,320,N.E.C.,NEC,4,FWD,u,Vertrokken naar FC Machida Zelvia,0,0,0,0,0,0,0,0,0,0,0,0,0,69,0.9
-310,55543,Bryan,Linssen,Linssen,,9,320,N.E.C.,NEC,4,FWD,a,,1066,3,0,2,19,0,0,0,3,1,0,5,37,78,10.7
+310,55543,Bryan,Linssen,Linssen,,9,320,N.E.C.,NEC,4,FWD,a,,1066,3,0,2,19,0,0,0,3,1,0,5,37,78,10.8
 311,240860,Kaj,Sierhuis,Sierhuis,,9,320,N.E.C.,NEC,4,FWD,a,,397,2,1,1,7,0,0,0,0,0,0,0,23,78,6.4
 480,217119,Jamiro,Monteiro,Monteiro,,9,320,N.E.C.,NEC,3,MID,a,,800,1,1,2,11,0,0,0,1,0,0,2,33,57,0.5
 491,220046,Emre,Mor,Mor,,9,320,N.E.C.,NEC,3,MID,u,Profcarrière onderbroken,73,0,1,0,1,0,0,0,0,0,0,0,7,70,0.4
@@ -324,7 +324,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 563,638556,Ayodele,Thomas,Thomas,,9,320,N.E.C.,NEC,3,MID,n,Disciplinaire maatregelen,195,0,0,0,3,0,0,0,1,0,0,0,5,67,0.0
 602,247957,Mitchel,Bakker,Bakker,,9,320,N.E.C.,NEC,2,DEF,a,,528,0,1,2,7,0,0,1,2,0,0,3,20,49,0.1
 312,551220,Tom,De Graaff,De Graaff,,10,424,PEC Zwolle,PEC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,42,0.9
-313,219250,Jasper,Schendelaar,Schendelaar,,10,424,PEC Zwolle,PEC,1,GK,a,,1440,0,0,3,28,0,0,0,0,0,70,8,62,47,5.5
+313,219250,Jasper,Schendelaar,Schendelaar,,10,424,PEC Zwolle,PEC,1,GK,a,,1440,0,0,3,28,0,0,0,0,0,70,8,62,47,5.6
 314,543310,Duke,Verduin,Verduin,,10,424,PEC Zwolle,PEC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.8
 315,204641,Sherel,Floranus,Floranus,,10,424,PEC Zwolle,PEC,2,DEF,a,,501,0,0,1,13,0,0,0,3,1,0,0,7,44,1.2
 316,512115,Olivier,Aertssen,Aertssen,,10,424,PEC Zwolle,PEC,2,DEF,a,,1297,0,0,3,27,0,0,0,2,0,0,3,35,44,0.3
@@ -332,7 +332,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 318,565814,Damian,van der Haar,Van der Haar,,10,424,PEC Zwolle,PEC,2,DEF,a,,913,0,2,5,17,0,0,0,0,0,0,4,48,45,1.4
 319,492630,Tijs,Velthuis,Velthuis,,10,424,PEC Zwolle,PEC,2,DEF,a,,298,0,0,1,7,0,0,0,0,0,0,1,14,44,0.1
 320,646060,Dylan,Ruward,Ruward,,10,424,PEC Zwolle,PEC,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
-321,59836,Nick,Viergever,Viergever,,10,424,PEC Zwolle,PEC,2,DEF,a,,1440,1,0,3,28,0,0,0,0,0,0,3,44,45,5.8
+321,59836,Nick,Viergever,Viergever,,10,424,PEC Zwolle,PEC,2,DEF,a,,1440,1,0,3,28,0,0,0,0,0,0,3,44,45,5.7
 322,204650,Odysseus,Velanas,Velanas,,10,424,PEC Zwolle,PEC,3,MID,a,,108,0,0,0,6,0,0,0,0,0,0,0,6,57,0.0
 323,173827,Ryan,Thomas,Thomas,,10,424,PEC Zwolle,PEC,3,MID,i,Knieblessure,1025,0,0,3,14,0,0,0,1,0,0,3,29,53,0.3
 324,625317,Nick,Fichtinger,Fichtinger,,10,424,PEC Zwolle,PEC,3,MID,i,Knieblessure,422,0,0,1,8,0,0,0,0,0,0,0,12,47,0.0
@@ -351,7 +351,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 573,455784,Filip,Krastev,Krastev,,10,424,PEC Zwolle,PEC,3,MID,i,Achillespeesblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,64,0.0
 594,722747,Gilles,van der Wal,Van der Wal,,10,424,PEC Zwolle,PEC,3,MID,a,,457,0,0,2,6,0,0,0,2,0,0,0,13,45,0.0
 164,215145,Sam,Lammers,Lammers,,11,204,PSV,PSV,4,FWD,a,,58,0,0,0,1,0,0,0,0,0,0,0,4,73,1.0
-296,568331,Kodai,Sano,Sano,,11,204,PSV,PSV,3,MID,a,,1256,2,1,4,14,0,0,0,2,0,0,1,45,74,6.6
+296,568331,Kodai,Sano,Sano,,11,204,PSV,PSV,3,MID,a,,1256,2,1,4,14,0,0,0,2,0,0,1,45,74,6.5
 297,588352,Sami,Ouaissa,Ouaissa,,11,204,PSV,PSV,3,MID,i,Blessure,78,0,0,0,2,0,0,0,0,0,0,0,2,73,4.0
 334,167073,Nick,Olij,Olij,,11,204,PSV,PSV,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.8
 335,446189,Matej,Kovar,Kovar,,11,204,PSV,PSV,1,GK,a,,1440,0,0,3,18,0,0,0,0,0,55,4,57,56,8.9
@@ -359,13 +359,13 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 338,240244,Armando,Obispo,Obispo,,11,204,PSV,PSV,2,DEF,a,,1218,0,2,2,17,0,0,0,3,0,0,4,39,52,4.4
 339,510162,Ryan,Flamingo,Flamingo,,11,204,PSV,PSV,2,DEF,a,,535,1,0,1,9,0,0,0,0,0,0,3,26,53,5.3
 340,250676,Sergiño,Dest,Dest,,11,204,PSV,PSV,2,DEF,a,,1267,2,4,3,14,0,0,0,3,0,0,8,68,75,33.1
-341,429171,Mauro,Júnior,Mauro Jr.,,11,204,PSV,PSV,2,DEF,i,Liesblessure,1024,2,2,1,14,0,0,0,1,0,0,5,47,69,21.0
+341,429171,Mauro,Júnior,Mauro Jr.,,11,204,PSV,PSV,2,DEF,i,Liesblessure,1024,2,2,1,14,0,0,0,1,0,0,5,47,69,20.9
 342,615389,Wessel,Kuhn,Kuhn,,11,204,PSV,PSV,2,DEF,i,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
 343,534223,Adamo,Nagalo,Nagalo,,11,204,PSV,PSV,2,DEF,i,Blessure,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 344,554683,Yarek,Gasiorowski,Gasiorowski,,11,204,PSV,PSV,2,DEF,a,,303,0,0,2,1,0,0,0,0,0,0,0,17,57,4.6
 345,636864,Fabian,Merién,Merién,,11,204,PSV,PSV,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0.1
 346,501441,Kiliann,Sildillia,Sildillia,,11,204,PSV,PSV,2,DEF,a,,116,1,1,0,5,0,0,0,0,0,0,0,16,46,0.3
-347,577717,Ruben,van Bommel,Van Bommel,,11,204,PSV,PSV,3,MID,a,,1024,7,8,6,8,0,0,0,3,0,0,12,102,98,38.1
+347,577717,Ruben,van Bommel,Van Bommel,,11,204,PSV,PSV,3,MID,a,,1025,7,8,6,8,0,0,0,3,0,0,12,102,98,38.3
 348,231765,Guus,Til,Til,,11,204,PSV,PSV,3,MID,a,,1177,8,4,3,13,0,0,0,3,0,0,5,86,119,10.9
 349,230152,Jerdy,Schouten,Schouten,,11,204,PSV,PSV,3,MID,i,Knieblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,64,0.1
 350,231653,Joey,Veerman,Veerman,,11,204,PSV,PSV,3,MID,u,Vertrokken naar Borussia Dortmund,90,0,0,0,1,0,0,0,0,0,0,0,2,110,1.0
@@ -377,27 +377,27 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 356,546410,Paul,Wanner,Wanner,,11,204,PSV,PSV,3,MID,a,,650,0,5,2,7,0,0,0,0,0,0,1,35,87,0.4
 357,651260,Noah,Fernandez,Fernandez,,11,204,PSV,PSV,3,MID,a,,446,1,1,1,7,0,0,0,3,0,0,3,23,58,1.1
 359,624893,Jim,Koller,Koller,,11,204,PSV,PSV,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
-360,463414,Sven,Mijnans,Mijnans,,11,204,PSV,PSV,3,MID,i,Blessure,772,10,5,3,10,0,0,1,1,1,0,9,92,108,5.2
-361,439742,Ricardo,Pepi,Pepi,,11,204,PSV,PSV,4,FWD,a,,744,7,2,1,8,0,0,0,0,0,0,8,63,113,9.9
+360,463414,Sven,Mijnans,Mijnans,,11,204,PSV,PSV,3,MID,i,Blessure,772,10,5,3,10,0,0,1,1,1,0,9,92,108,5.0
+361,439742,Ricardo,Pepi,Pepi,,11,204,PSV,PSV,4,FWD,a,,744,7,2,1,8,0,0,0,0,0,0,8,63,114,10.3
 362,108168,Alassane,Pléa,Pléa,,11,204,PSV,PSV,4,FWD,i,Blessure,22,0,1,0,1,0,0,0,0,0,0,0,4,93,0.5
 426,630312,Ayoni,Santos,Santos,Ayoni Santos,11,204,PSV,PSV,3,MID,a,,433,1,2,0,10,0,0,0,0,0,0,2,28,52,0.4
 513,650593,Amir,Bouhamdi,Bouhamdi,,11,204,PSV,PSV,3,MID,a,,197,0,2,0,3,0,0,0,0,0,0,1,13,42,0.5
 514,576738,Essien,Bassey,Bassey,,11,204,PSV,PSV,2,DEF,u,Vertrokken naar Viking FK,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
 515,650596,Shuryjano,Cornecion,Cornecion,,11,204,PSV,PSV,3,MID,a,,55,1,0,0,1,0,0,0,0,0,0,0,9,44,0.0
-517,104215,Filip,Kostić,Kostić,,11,204,PSV,PSV,2,DEF,a,,639,2,2,3,6,0,0,0,4,0,0,5,46,64,2.3
+517,104215,Filip,Kostić,Kostić,,11,204,PSV,PSV,2,DEF,a,,639,2,2,3,6,0,0,0,4,0,0,5,46,64,2.4
 546,247955,Lutsharel,Geertruida,Geertruida,,11,204,PSV,PSV,2,DEF,a,,972,1,2,2,13,0,0,0,1,0,0,4,43,67,3.7
 550,664246,Khadim,Ngom,Ngom,,11,204,PSV,PSV,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 575,685552,Mikkel,Hansen,Bro Hansen,,11,204,PSV,PSV,4,FWD,a,,64,0,0,0,2,0,0,0,0,0,0,0,2,60,0.0
 137,511168,Mees,Hilgers,Hilgers,,12,318,sc Heerenveen,HEE,2,DEF,a,,269,0,0,1,2,0,0,0,0,0,0,1,13,49,0.3
 298,441300,Dirk,Proper,Proper,,12,318,sc Heerenveen,HEE,3,MID,a,,594,1,1,2,8,0,0,0,2,0,0,2,26,54,0.9
-385,578503,Bernt,Klaverboer,Klaverboer,,12,318,sc Heerenveen,HEE,1,GK,a,,1440,0,0,6,19,1,0,0,0,0,42,4,59,52,8.3
+385,578503,Bernt,Klaverboer,Klaverboer,,12,318,sc Heerenveen,HEE,1,GK,a,,1440,0,0,6,19,1,0,0,0,0,42,4,59,52,8.4
 386,165388,Andries,Noppert,Noppert,,12,318,sc Heerenveen,HEE,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.4
 387,703186,Timo,Schreuder,Schreuder,,12,318,sc Heerenveen,HEE,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.2
-388,233375,Sam,Kersten,Kersten,,12,318,sc Heerenveen,HEE,2,DEF,a,,1367,0,1,5,19,0,0,0,1,0,0,12,58,49,11.9
-389,546517,Maas,Willemsen,Willemsen,,12,318,sc Heerenveen,HEE,2,DEF,i,Ziek,1165,1,0,5,17,0,0,0,0,0,0,5,50,48,7.5
+388,233375,Sam,Kersten,Kersten,,12,318,sc Heerenveen,HEE,2,DEF,a,,1367,0,1,5,19,0,0,0,1,0,0,12,58,49,12.0
+389,546517,Maas,Willemsen,Willemsen,,12,318,sc Heerenveen,HEE,2,DEF,i,Ziek,1165,1,0,5,17,0,0,0,0,0,0,5,50,48,7.4
 390,538834,Nikolai,Hopland,Hopland,,12,318,sc Heerenveen,HEE,2,DEF,u,Vertrokken naar Randers FC,7,0,0,0,0,0,0,0,0,0,0,0,1,45,0.0
 391,535089,Hristiyan,Petrov,Petrov,,12,318,sc Heerenveen,HEE,2,DEF,a,,99,0,0,0,0,0,0,0,0,0,0,0,8,44,0.1
-392,554837,Oliver,Braude,Braude,,12,318,sc Heerenveen,HEE,2,DEF,a,,1305,2,2,5,19,0,0,0,1,0,0,7,67,59,10.7
+392,554837,Oliver,Braude,Braude,,12,318,sc Heerenveen,HEE,2,DEF,a,,1305,2,2,5,19,0,0,0,1,0,0,7,67,60,11.0
 393,487709,Vasilios,Zagaritis,Zagaritis,,12,318,sc Heerenveen,HEE,2,DEF,a,,1430,0,0,6,19,0,0,0,4,0,0,3,48,54,5.6
 394,629311,Mats,Egbring,Egbring,,12,318,sc Heerenveen,HEE,2,DEF,a,,91,0,0,1,0,0,0,0,0,0,0,2,10,40,0.8
 395,681898,Robin,Bouw,Bouw,,12,318,sc Heerenveen,HEE,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
@@ -405,14 +405,14 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 397,208749,Luuk,Brouwers,Brouwers,,12,318,sc Heerenveen,HEE,3,MID,u,Vertrokken naar Omonia Nicosia,31,0,0,0,1,0,0,0,0,0,0,0,2,63,0.4
 398,546816,Levi,Smans,Smans,,12,318,sc Heerenveen,HEE,3,MID,a,,855,1,7,5,9,0,0,0,1,0,0,2,55,64,0.4
 399,644623,Marcus,Linday,Linday,,12,318,sc Heerenveen,HEE,3,MID,a,,1070,0,1,4,14,1,0,0,3,0,0,0,27,58,0.2
-401,515937,Jacob,Trenskow,Trenskow,,12,318,sc Heerenveen,HEE,3,MID,a,,1402,7,8,6,19,0,0,0,1,0,0,13,109,91,29.4
+401,515937,Jacob,Trenskow,Trenskow,,12,318,sc Heerenveen,HEE,3,MID,a,,1402,7,8,6,19,0,0,0,1,0,0,13,109,91,29.6
 403,690499,Kai,Jansen,Jansen,,12,318,sc Heerenveen,HEE,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.1
 404,501599,Maxence,Rivera,Rivera,,12,318,sc Heerenveen,HEE,3,MID,a,,853,4,3,4,10,0,0,0,0,0,0,3,60,70,0.4
-406,490245,Ringo,Meerveld,Meerveld,,12,318,sc Heerenveen,HEE,3,MID,d,Uitgevallen met een blessure,869,5,2,1,15,0,0,0,0,0,0,5,61,68,3.5
+406,490245,Ringo,Meerveld,Meerveld,,12,318,sc Heerenveen,HEE,3,MID,i,Knieblessure,869,5,2,1,15,0,0,0,0,0,0,5,61,68,3.4
 407,560108,Nolhan,Courtens,Courtens,,12,318,sc Heerenveen,HEE,3,MID,a,,1039,2,0,5,14,0,0,0,2,0,0,1,40,45,0.4
 408,591233,Jermaine,Rijssel,Rijssel,,12,318,sc Heerenveen,HEE,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
 409,492976,Luca,Oyen,Oyen,,12,318,sc Heerenveen,HEE,3,MID,a,,255,3,3,0,4,0,0,0,1,0,0,0,38,60,0.0
-410,222699,Dylan,Vente,Vente,,12,318,sc Heerenveen,HEE,4,FWD,a,,1337,6,2,6,17,0,0,0,1,0,0,11,72,69,8.2
+410,222699,Dylan,Vente,Vente,,12,318,sc Heerenveen,HEE,4,FWD,a,,1337,6,2,6,17,0,0,0,1,0,0,11,72,69,8.4
 505,696404,Lanroy,Machine,Machine,,12,318,sc Heerenveen,HEE,4,FWD,a,,103,0,0,0,0,0,0,0,0,0,0,0,6,51,0.3
 565,549738,Marko Jabbar Hussein,Farji,Farji,Marko Farji,12,318,sc Heerenveen,HEE,3,MID,a,,77,1,0,0,1,0,0,0,1,0,0,0,12,63,0.0
 576,219177,Roberts,Uldrikis,Uldrikis,,12,318,sc Heerenveen,HEE,4,FWD,a,,110,0,2,0,2,0,0,0,0,0,0,0,13,53,0.0
@@ -423,7 +423,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 167,120043,Michael,Brouwer,Brouwer,,13,323,Sparta Rotterdam,SPA,1,GK,i,Enkelblessure,797,0,0,0,23,0,0,0,0,0,38,0,16,44,0.2
 411,515847,Pascal,Kuiper,Kuiper,,13,323,Sparta Rotterdam,SPA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.2
 412,107645,Filip,Bednarek,Bednarek,,13,323,Sparta Rotterdam,SPA,1,GK,a,,642,0,0,0,18,0,0,0,0,0,19,0,14,43,0.8
-413,609883,Marvin,Young,Young,,13,323,Sparta Rotterdam,SPA,2,DEF,a,,1331,2,2,0,39,0,0,0,1,0,0,2,33,54,9.3
+413,609883,Marvin,Young,Young,,13,323,Sparta Rotterdam,SPA,2,DEF,a,,1331,2,2,0,39,0,0,0,1,0,0,2,33,54,9.2
 414,498217,Teo,Quintero,Quintero,,13,323,Sparta Rotterdam,SPA,2,DEF,i,Bovenbeenblessure,248,0,0,0,8,0,0,0,0,0,0,0,8,47,0.4
 415,550453,Mike,Kleijn,Kleijn,,13,323,Sparta Rotterdam,SPA,2,DEF,u,Verhuurd aan FC Volendam,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 416,222693,Boyd,Reith,Reith,,13,323,Sparta Rotterdam,SPA,2,DEF,a,,198,0,0,0,6,0,0,0,0,0,0,0,3,42,0.1
@@ -441,7 +441,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 429,489856,Alwande,Roaldsøy,Roaldsøy,,13,323,Sparta Rotterdam,SPA,3,MID,a,,134,0,0,0,4,0,0,0,1,0,0,0,6,45,0.0
 430,492260,Casper,Terho,Terho,,13,323,Sparta Rotterdam,SPA,3,MID,a,,439,1,0,1,11,0,0,0,1,0,0,2,21,53,0.0
 431,511784,Joel,Ideho,Ideho,,13,323,Sparta Rotterdam,SPA,3,MID,a,,194,1,1,0,6,0,0,0,0,0,0,0,17,48,0.1
-433,546601,Milan,Zonneveld,Zonneveld,,13,323,Sparta Rotterdam,SPA,4,FWD,a,,1046,8,3,0,34,1,0,0,1,0,0,10,74,66,18.8
+433,546601,Milan,Zonneveld,Zonneveld,,13,323,Sparta Rotterdam,SPA,4,FWD,a,,1046,8,3,0,34,1,0,0,1,0,0,10,74,66,18.6
 508,703696,Robin,van Cruijsen,Van Cruijsen,,13,323,Sparta Rotterdam,SPA,3,MID,a,,505,1,0,0,15,0,0,0,0,0,0,0,21,59,0.2
 525,728234,Duncan,Lindhout,Lindhout,,13,323,Sparta Rotterdam,SPA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 527,666742,Rik,Suur,Suur,,13,323,Sparta Rotterdam,SPA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
@@ -465,7 +465,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 443,593017,Gerald,Alders,Alders,,14,905,Telstar,TEL,2,DEF,a,,886,0,0,3,18,0,0,0,2,0,0,0,25,45,1.1
 444,607727,Abdelnour,Soualhia,Soualhia,,14,905,Telstar,TEL,2,DEF,a,,1440,3,3,1,34,0,0,0,3,0,0,5,52,46,4.1
 445,134408,Marvin,Peersman,Peersman,,14,905,Telstar,TEL,2,DEF,a,,1361,0,0,1,33,0,0,0,2,0,0,0,21,48,3.0
-446,510779,Tyrone,Owusu,Owusu,,14,905,Telstar,TEL,3,MID,d,Blessure,1108,5,2,3,26,0,0,0,1,0,0,7,66,49,2.7
+446,510779,Tyrone,Owusu,Owusu,,14,905,Telstar,TEL,3,MID,d,Blessure,1108,5,2,3,26,0,0,0,1,0,0,7,66,49,2.6
 447,564251,Nils,Rossen,Rossen,,14,905,Telstar,TEL,3,MID,a,,1376,0,0,2,33,0,0,0,0,0,0,0,34,53,0.2
 448,698792,Rayyan,Koubini,Koubini,,14,905,Telstar,TEL,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 449,501776,Patrick,Brouwer,Brouwer,,14,905,Telstar,TEL,3,MID,a,,1306,3,5,1,32,0,0,0,0,0,0,6,67,59,4.1
@@ -483,7 +483,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 86,175948,Stijn,van Gassel,Van Gassel,,15,539,Excelsior,EXC,1,GK,a,,1350,0,1,4,31,1,0,0,0,0,48,3,48,45,13.3
 87,441276,Calvin,Raatsie,Raatsie,,15,539,Excelsior,EXC,1,GK,u,Vertrokken naar FC Dordrecht,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 88,678524,Tijmen,Holla,Holla,,15,539,Excelsior,EXC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.2
-89,511268,Rick,Meissen,Meissen,,15,539,Excelsior,EXC,2,DEF,d,Enkelblessure,1288,1,0,3,31,0,0,0,1,0,0,2,35,44,1.9
+89,511268,Rick,Meissen,Meissen,,15,539,Excelsior,EXC,2,DEF,d,Enkelblessure,1288,1,0,3,31,0,0,0,1,0,0,2,35,44,1.8
 90,546834,Stan,Henderikx,Henderikx,,15,539,Excelsior,EXC,2,DEF,u,Verhuurd aan FC Dordrecht,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.2
 91,508546,Casper,Widell,Widell,,15,539,Excelsior,EXC,2,DEF,d,Ziek,1185,2,0,2,31,0,0,0,0,0,0,3,37,43,5.2
 92,513535,Nolan,Martens,Martens,,15,539,Excelsior,EXC,2,DEF,u,Vertrokken naar De Graafschap,119,0,0,1,1,0,0,0,0,0,0,0,7,40,1.2
@@ -501,10 +501,10 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 104,550219,Gyan,de Regt,De Regt,,15,539,Excelsior,EXC,3,MID,u,Vertrokken naar Holstein Kiel,84,0,1,1,0,0,0,0,0,0,0,0,6,54,4.3
 105,554179,Daniël,van Vianen,Van Vianen,,15,539,Excelsior,EXC,3,MID,a,,478,0,0,2,11,0,0,0,0,0,0,0,14,50,0.1
 106,649943,Yacqub,Finey,Finey,,15,539,Excelsior,EXC,3,MID,a,,21,0,0,0,0,0,0,0,0,0,0,0,2,53,0.0
-107,584686,Nesto,Groen,Groen,,15,539,Excelsior,EXC,4,FWD,a,,208,1,0,0,10,0,0,0,1,1,0,3,12,44,0.8
+107,584686,Nesto,Groen,Groen,,15,539,Excelsior,EXC,4,FWD,a,,208,1,0,0,10,0,0,0,1,1,0,3,12,44,0.7
 108,554203,David,Garden,Garden,,15,539,Excelsior,EXC,4,FWD,d,Ziek,695,3,0,2,14,0,0,0,0,0,0,1,33,50,1.5
 203,634249,Jan,Plug,Plug,,15,539,Excelsior,EXC,2,DEF,a,,1350,0,0,4,31,1,0,0,2,0,0,1,30,41,10.9
-225,576736,Aymen,Sliti,Sliti,,15,539,Excelsior,EXC,3,MID,a,,939,5,2,5,20,0,0,0,0,0,0,8,69,50,2.0
+225,576736,Aymen,Sliti,Sliti,,15,539,Excelsior,EXC,3,MID,a,,939,5,2,5,20,0,0,0,0,0,0,8,69,51,2.1
 484,579076,Ilano,Silva Timas,Silva Timas,,15,539,Excelsior,EXC,3,MID,a,,249,0,1,0,4,0,0,0,0,0,0,0,13,48,0.0
 489,437615,Celton,Biai,Biai,,15,539,Excelsior,EXC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 503,513209,Valentin,Sulzbacher,Sulzbacher,,15,539,Excelsior,EXC,3,MID,a,,115,1,0,0,7,0,0,0,2,0,0,0,9,49,0.0
@@ -544,7 +544,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 586,644573,Sem,Eekhout,Eekhout,,16,701,ADO Den Haag,ADO,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 600,234548,Álex,Pozo,Pozo,,16,701,ADO Den Haag,ADO,3,MID,a,,74,0,0,0,2,0,0,0,1,0,0,0,2,55,0.0
 64,577122,Billy,Van Duijl,Van Duijl,,17,314,SC Cambuur,CAM,2,DEF,a,,1144,1,2,4,22,0,0,0,1,0,0,5,48,46,3.7
-190,573060,Rafik,El Arguioui,El Arguioui,,17,314,SC Cambuur,CAM,3,MID,a,,1379,8,4,3,33,0,0,0,2,0,0,8,93,51,18.5
+190,573060,Rafik,El Arguioui,El Arguioui,,17,314,SC Cambuur,CAM,3,MID,a,,1379,8,4,3,33,0,0,0,2,0,0,8,93,52,18.8
 363,494964,Thijs,Jansen,Jansen,,17,314,SC Cambuur,CAM,1,GK,a,,1440,0,0,3,35,1,0,0,1,0,54,6,45,44,1.6
 364,700278,Matthijs,Kalisvaart,Kalisvaart,,17,314,SC Cambuur,CAM,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
 365,554604,Jasper,Meijster,Meijster,,17,314,SC Cambuur,CAM,1,GK,i,Handblessure,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
@@ -554,7 +554,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 369,491412,Rik,Mulders,Mulders,,17,314,SC Cambuur,CAM,2,DEF,a,,190,0,0,1,6,0,0,0,1,0,0,0,10,43,0.1
 370,669176,Jelte,Priem,Priem,,17,314,SC Cambuur,CAM,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.2
 371,624929,Lucas,Jetten,Jetten,,17,314,SC Cambuur,CAM,2,DEF,a,,348,0,0,0,16,0,0,0,1,0,0,0,3,38,4.5
-372,675342,Morgan,Costarelli,Costarelli,,17,314,SC Cambuur,CAM,2,DEF,a,,1196,2,3,4,21,0,0,0,2,0,0,5,60,46,2.2
+372,675342,Morgan,Costarelli,Costarelli,,17,314,SC Cambuur,CAM,2,DEF,a,,1196,2,3,4,21,0,0,0,2,0,0,5,60,46,2.4
 373,671098,Ryan,van de Pavert,Van de Pavert,,17,314,SC Cambuur,CAM,3,MID,u,Teruggekeerd naar Jong Ajax,45,0,0,0,3,0,0,0,0,0,0,0,1,44,0.3
 374,692988,Fabian,Kvam,Kvam,,17,314,SC Cambuur,CAM,3,MID,a,,389,1,0,2,7,0,0,0,0,0,0,1,21,48,0.0
 375,669397,Ethan,Apkakou,Apkakou,,17,314,SC Cambuur,CAM,3,MID,a,,186,0,0,0,5,0,0,0,0,0,0,0,7,47,0.0
@@ -564,7 +564,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 379,703219,Wiebe,van der Heide,Van der Heide,,17,314,SC Cambuur,CAM,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.3
 380,632961,Iwan,Henstra,Henstra,,17,314,SC Cambuur,CAM,3,MID,a,,502,2,0,0,20,0,0,0,1,0,0,0,27,48,0.2
 381,625192,Wiebe,Kooistra,Kooistra,,17,314,SC Cambuur,CAM,3,MID,a,,203,0,2,0,8,0,0,0,2,0,0,0,12,49,0.0
-382,545713,Ilyès,Hamache,Hamache,,17,314,SC Cambuur,CAM,3,MID,i,Blessure,1185,7,5,4,26,0,0,0,0,0,0,10,92,56,5.9
+382,545713,Ilyès,Hamache,Hamache,,17,314,SC Cambuur,CAM,3,MID,i,Blessure,1185,7,5,4,26,0,0,0,0,0,0,10,92,56,5.7
 383,576753,Skye,Vink,Vink,,17,314,SC Cambuur,CAM,4,FWD,i,Blessure,259,0,0,0,14,0,0,0,0,0,0,0,11,45,0.8
 384,513579,Nicolas,Binder,Binder,,17,314,SC Cambuur,CAM,4,FWD,a,,897,6,2,3,17,0,0,0,1,0,0,11,64,52,3.3
 519,624906,Sami,Bouhoudane,Bouhoudane,,17,314,SC Cambuur,CAM,4,FWD,a,,514,0,3,0,16,0,0,0,1,0,0,0,25,49,0.6
@@ -602,7 +602,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 473,174454,Thomas,Verheydt,Verheydt,,18,207,Willem II,WIL,4,FWD,a,,160,1,0,0,5,0,0,0,1,0,0,0,13,49,0.5
 474,703876,Siegert,Baartmans,Baartmans,,18,207,Willem II,WIL,4,FWD,u,Verhuurd aan FC Eindhoven,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.1
 499,492980,Mats,Lemmens,Lemmens,,18,207,Willem II,WIL,2,DEF,a,,675,0,0,2,18,0,0,0,0,0,0,5,26,44,0.0
-506,184508,Hidde,ter Avest,Ter Avest,,18,207,Willem II,WIL,2,DEF,a,,1222,1,2,2,29,0,0,0,1,0,0,6,43,44,0.6
+506,184508,Hidde,ter Avest,Ter Avest,,18,207,Willem II,WIL,2,DEF,a,,1222,1,2,2,29,0,0,0,1,0,0,6,43,44,0.7
 523,736839,Julian,van Esdonk,Van Esdonk,,18,207,Willem II,WIL,3,MID,a,,1,0,0,0,0,0,0,0,0,0,0,0,1,44,0.0
 524,748274,Ismael,Mouhoul,Mouhoul,,18,207,Willem II,WIL,3,MID,a,,1,0,0,0,0,0,0,0,1,0,0,0,0,44,0.1
 536,748271,Divano,Iglesias,Iglesias,,18,207,Willem II,WIL,3,MID,a,,1,0,0,0,0,0,0,0,0,0,0,0,1,44,0.0

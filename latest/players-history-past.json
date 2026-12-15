@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-08T12:48:22.500014+00:00",
+  "generated_at": "2026-12-15T10:47:28.930635+00:00",
   "players": [
     {
       "player_id": 219,
@@ -3299,6 +3299,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 2
+        }
+      ]
+    },
+    {
+      "player_id": 611,
+      "opta_id": 590008,
+      "first_name": "Jasper",
+      "second_name": "Hartog",
+      "web_name": "Hartog",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 590008,
+          "start_cost": 45,
+          "end_cost": 44,
+          "total_points": 0,
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
