@@ -14,3 +14,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 137,122,14,2026-11-29T13:30:00Z,False,7,Fortuna Sittard,1,2,False,76,0,0,0,1,0,0,0,0,0,0,0,2,49,191,0,2,-2
 137,135,15,2026-12-06T11:15:00Z,True,17,SC Cambuur,2,1,False,78,0,0,0,1,0,0,0,0,0,0,0,2,49,196,7,2,5
 137,144,16,2026-12-12T17:45:00Z,True,8,Go Ahead Eagles,3,0,False,90,0,0,1,0,0,0,0,0,0,0,1,7,49,214,15,1,14
+137,146,17,2026-12-19T20:00:00Z,False,5,FC Utrecht,0,0,False,90,0,0,1,0,0,0,0,0,0,0,0,6,49,221,9,0,9

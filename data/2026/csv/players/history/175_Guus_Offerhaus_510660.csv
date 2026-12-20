@@ -15,3 +15,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 175,118,14,2026-11-29T11:15:00Z,False,16,ADO Den Haag,3,4,False,24,0,0,0,0,0,0,0,1,0,0,0,0,47,619,0,5,-5
 175,129,15,2026-12-06T13:30:00Z,False,1,Ajax,4,0,False,33,0,0,0,2,0,0,0,0,0,0,0,0,47,604,0,14,-14
 175,140,16,2026-12-12T15:30:00Z,True,7,Fortuna Sittard,1,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,46,595,0,7,-7
+175,146,17,2026-12-19T20:00:00Z,True,12,sc Heerenveen,0,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,46,587,0,9,-9
