@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-15T10:47:28.930635+00:00",
+  "generated_at": "2026-12-21T12:48:17.237352+00:00",
   "players": [
     {
       "player_id": 219,
@@ -273,36 +273,6 @@
       ]
     },
     {
-      "player_id": 427,
-      "opta_id": 510170,
-      "first_name": "Julian",
-      "second_name": "Baas",
-      "web_name": "Baas",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 510170,
-          "start_cost": 45,
-          "end_cost": 44,
-          "total_points": 36,
-          "minutes": 1293,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 6,
-          "goals_conceded": 24,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 5,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 24,
       "opta_id": 498040,
       "first_name": "Youri",
@@ -329,6 +299,36 @@
           "saves": 0,
           "own_goals": 1,
           "bonus": 17
+        }
+      ]
+    },
+    {
+      "player_id": 427,
+      "opta_id": 510170,
+      "first_name": "Julian",
+      "second_name": "Baas",
+      "web_name": "Baas",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 510170,
+          "start_cost": 45,
+          "end_cost": 44,
+          "total_points": 36,
+          "minutes": 1293,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 6,
+          "goals_conceded": 24,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 5,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
@@ -1203,36 +1203,6 @@
       ]
     },
     {
-      "player_id": 167,
-      "opta_id": 120043,
-      "first_name": "Michael",
-      "second_name": "Brouwer",
-      "web_name": "Brouwer",
-      "known_name": "",
-      "position": "GK",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 120043,
-          "start_cost": 45,
-          "end_cost": 43,
-          "total_points": 3,
-          "minutes": 135,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 3,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 4,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 449,
       "opta_id": 501776,
       "first_name": "Patrick",
@@ -1259,6 +1229,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 11
+        }
+      ]
+    },
+    {
+      "player_id": 167,
+      "opta_id": 120043,
+      "first_name": "Michael",
+      "second_name": "Brouwer",
+      "web_name": "Brouwer",
+      "known_name": "",
+      "position": "GK",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 120043,
+          "start_cost": 45,
+          "end_cost": 43,
+          "total_points": 3,
+          "minutes": 135,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 3,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 4,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
@@ -3963,36 +3963,6 @@
       ]
     },
     {
-      "player_id": 111,
-      "opta_id": 497264,
-      "first_name": "Rijk",
-      "second_name": "Janse",
-      "web_name": "Janse",
-      "known_name": "",
-      "position": "GK",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 497264,
-          "start_cost": 40,
-          "end_cost": 40,
-          "total_points": 2,
-          "minutes": 84,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 2,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 3,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 23,
       "opta_id": 615379,
       "first_name": "Dies",
@@ -4019,6 +3989,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 17
+        }
+      ]
+    },
+    {
+      "player_id": 111,
+      "opta_id": 497264,
+      "first_name": "Rijk",
+      "second_name": "Janse",
+      "web_name": "Janse",
+      "known_name": "",
+      "position": "GK",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 497264,
+          "start_cost": 40,
+          "end_cost": 40,
+          "total_points": 2,
+          "minutes": 84,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 2,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 3,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
@@ -4173,36 +4173,6 @@
       ]
     },
     {
-      "player_id": 33,
-      "opta_id": 648146,
-      "first_name": "Jinairo",
-      "second_name": "Johnson",
-      "web_name": "Johnson",
-      "known_name": "",
-      "position": "DEF",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 648146,
-          "start_cost": 40,
-          "end_cost": 40,
-          "total_points": 1,
-          "minutes": 10,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 0,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 257,
       "opta_id": 640351,
       "first_name": "Owen",
@@ -4222,6 +4192,36 @@
           "assists": 0,
           "clean_sheets": 0,
           "goals_conceded": 1,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
+        }
+      ]
+    },
+    {
+      "player_id": 33,
+      "opta_id": 648146,
+      "first_name": "Jinairo",
+      "second_name": "Johnson",
+      "web_name": "Johnson",
+      "known_name": "",
+      "position": "DEF",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 648146,
+          "start_cost": 40,
+          "end_cost": 40,
+          "total_points": 1,
+          "minutes": 10,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
           "penalties_saved": 0,
           "penalties_missed": 0,
           "yellow_cards": 0,
@@ -6663,36 +6663,6 @@
       ]
     },
     {
-      "player_id": 442,
-      "opta_id": 466381,
-      "first_name": "Nigel",
-      "second_name": "Ogidi Nwankwo",
-      "web_name": "Ogidi Nwankwo",
-      "known_name": "",
-      "position": "DEF",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 466381,
-          "start_cost": 40,
-          "end_cost": 39,
-          "total_points": 3,
-          "minutes": 38,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 0,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 176,
       "opta_id": 599622,
       "first_name": "Neville",
@@ -6719,6 +6689,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 1
+        }
+      ]
+    },
+    {
+      "player_id": 442,
+      "opta_id": 466381,
+      "first_name": "Nigel",
+      "second_name": "Ogidi Nwankwo",
+      "web_name": "Ogidi Nwankwo",
+      "known_name": "",
+      "position": "DEF",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 466381,
+          "start_cost": 40,
+          "end_cost": 39,
+          "total_points": 3,
+          "minutes": 38,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
@@ -7953,36 +7953,6 @@
       ]
     },
     {
-      "player_id": 327,
-      "opta_id": 660647,
-      "first_name": "Gabriel",
-      "second_name": "Reiziger",
-      "web_name": "Reiziger",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 660647,
-          "start_cost": 45,
-          "end_cost": 40,
-          "total_points": 19,
-          "minutes": 193,
-          "goals_scored": 1,
-          "assists": 0,
-          "clean_sheets": 1,
-          "goals_conceded": 3,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 436,
       "opta_id": 465180,
       "first_name": "Daan",
@@ -8009,6 +7979,36 @@
           "saves": 10,
           "own_goals": 0,
           "bonus": 3
+        }
+      ]
+    },
+    {
+      "player_id": 327,
+      "opta_id": 660647,
+      "first_name": "Gabriel",
+      "second_name": "Reiziger",
+      "web_name": "Reiziger",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 660647,
+          "start_cost": 45,
+          "end_cost": 40,
+          "total_points": 19,
+          "minutes": 193,
+          "goals_scored": 1,
+          "assists": 0,
+          "clean_sheets": 1,
+          "goals_conceded": 3,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
@@ -8703,36 +8703,6 @@
       ]
     },
     {
-      "player_id": 349,
-      "opta_id": 230152,
-      "first_name": "Jerdy",
-      "second_name": "Schouten",
-      "web_name": "Schouten",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 230152,
-          "start_cost": 60,
-          "end_cost": 59,
-          "total_points": 73,
-          "minutes": 2373,
-          "goals_scored": 1,
-          "assists": 2,
-          "clean_sheets": 8,
-          "goals_conceded": 33,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 2,
-          "red_cards": 1,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 3
-        }
-      ]
-    },
-    {
       "player_id": 80,
       "opta_id": 560374,
       "first_name": "Lewis",
@@ -8759,6 +8729,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 2
+        }
+      ]
+    },
+    {
+      "player_id": 349,
+      "opta_id": 230152,
+      "first_name": "Jerdy",
+      "second_name": "Schouten",
+      "web_name": "Schouten",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 230152,
+          "start_cost": 60,
+          "end_cost": 59,
+          "total_points": 73,
+          "minutes": 2373,
+          "goals_scored": 1,
+          "assists": 2,
+          "clean_sheets": 8,
+          "goals_conceded": 33,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 2,
+          "red_cards": 1,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 3
         }
       ]
     },
@@ -9513,36 +9513,6 @@
       ]
     },
     {
-      "player_id": 275,
-      "opta_id": 486465,
-      "first_name": "Søren",
-      "second_name": "Tengstedt",
-      "web_name": "Tengstedt",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 486465,
-          "start_cost": 45,
-          "end_cost": 44,
-          "total_points": 39,
-          "minutes": 684,
-          "goals_scored": 4,
-          "assists": 0,
-          "clean_sheets": 2,
-          "goals_conceded": 14,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 1,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 239,
       "opta_id": 477682,
       "first_name": "Casper",
@@ -9569,6 +9539,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 1
+        }
+      ]
+    },
+    {
+      "player_id": 275,
+      "opta_id": 486465,
+      "first_name": "Søren",
+      "second_name": "Tengstedt",
+      "web_name": "Tengstedt",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 486465,
+          "start_cost": 45,
+          "end_cost": 44,
+          "total_points": 39,
+          "minutes": 684,
+          "goals_scored": 4,
+          "assists": 0,
+          "clean_sheets": 2,
+          "goals_conceded": 14,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
@@ -10713,36 +10713,6 @@
       ]
     },
     {
-      "player_id": 305,
-      "opta_id": 422078,
-      "first_name": "Willum",
-      "second_name": "Willumsson",
-      "web_name": "Willumsson",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 422078,
-          "start_cost": 65,
-          "end_cost": 56,
-          "total_points": 4,
-          "minutes": 96,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 1,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 1,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 130,
       "opta_id": 434030,
       "first_name": "Brynjólfur",
@@ -10769,6 +10739,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 9
+        }
+      ]
+    },
+    {
+      "player_id": 305,
+      "opta_id": 422078,
+      "first_name": "Willum",
+      "second_name": "Willumsson",
+      "web_name": "Willumsson",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 422078,
+          "start_cost": 65,
+          "end_cost": 56,
+          "total_points": 4,
+          "minutes": 96,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 1,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },
@@ -11823,36 +11823,6 @@
       ]
     },
     {
-      "player_id": 354,
-      "opta_id": 624896,
-      "first_name": "Joel",
-      "second_name": "van den Berg",
-      "web_name": "Van den Berg",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 624896,
-          "start_cost": 45,
-          "end_cost": 44,
-          "total_points": 5,
-          "minutes": 138,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 3,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 1,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "bonus": 0
-        }
-      ]
-    },
-    {
       "player_id": 187,
       "opta_id": 464744,
       "first_name": "Davy",
@@ -11879,6 +11849,36 @@
           "saves": 0,
           "own_goals": 0,
           "bonus": 2
+        }
+      ]
+    },
+    {
+      "player_id": 354,
+      "opta_id": 624896,
+      "first_name": "Joel",
+      "second_name": "van den Berg",
+      "web_name": "Van den Berg",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 624896,
+          "start_cost": 45,
+          "end_cost": 44,
+          "total_points": 5,
+          "minutes": 138,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 3,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "bonus": 0
         }
       ]
     },

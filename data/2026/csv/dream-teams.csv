@@ -175,14 +175,25 @@ gw,16,8,225,576736,Aymen Sliti,MID,10,False
 gw,16,9,361,439742,Ricardo Pepi,FWD,20,True
 gw,16,10,129,597363,Thom van Bergen,FWD,16,False
 gw,16,11,130,434030,Brynjólfur Willumsson,FWD,12,False
-season,,1,434,132100,Ronald Koeman Jr.,GK,74,False
-season,,2,210,573121,Givairo Read,DEF,81,False
-season,,3,63,646065,Mateo Chávez,DEF,77,False
-season,,4,340,250676,Sergiño Dest,DEF,68,False
-season,,5,401,515937,Jacob Trenskow,MID,109,False
-season,,6,347,577717,Ruben van Bommel,MID,102,False
-season,,7,275,486465,Søren Tengstedt,MID,100,False
-season,,8,509,177591,Julian Brandt,MID,95,False
-season,,9,190,573060,Rafik El Arguioui,MID,93,False
-season,,10,129,597363,Thom van Bergen,FWD,113,True
-season,,11,130,434030,Brynjólfur Willumsson,FWD,97,False
+gw,17,1,516,77318,Marc ter Stegen,GK,8,False
+gw,17,2,445,134408,Marvin Peersman,DEF,15,True
+gw,17,3,338,240244,Armando Obispo,DEF,12,False
+gw,17,4,569,429905,Jakov Medic,DEF,9,False
+gw,17,5,245,441297,Syb van Ottele,DEF,9,False
+gw,17,6,149,550822,Daouda Weidmann,MID,15,False
+gw,17,7,120,538778,Tika de Jonge,MID,12,False
+gw,17,8,157,546604,Younes Taha,MID,12,False
+gw,17,9,480,217119,Jamiro Monteiro,MID,11,False
+gw,17,10,449,501776,Patrick Brouwer,MID,10,False
+gw,17,11,129,597363,Thom van Bergen,FWD,12,False
+season,,1,434,132100,Ronald Koeman Jr.,GK,81,False
+season,,2,63,646065,Mateo Chávez,DEF,82,False
+season,,3,210,573121,Givairo Read,DEF,82,False
+season,,4,392,554837,Oliver Braude,DEF,75,False
+season,,5,401,515937,Jacob Trenskow,MID,112,False
+season,,6,347,577717,Ruben van Bommel,MID,105,False
+season,,7,275,486465,Søren Tengstedt,MID,101,False
+season,,8,190,573060,Rafik El Arguioui,MID,98,False
+season,,9,509,177591,Julian Brandt,MID,98,False
+season,,10,129,597363,Thom van Bergen,FWD,125,True
+season,,11,130,434030,Brynjólfur Willumsson,FWD,99,False
