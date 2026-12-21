@@ -13,3 +13,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 558,123,14,2026-11-29T19:00:00Z,True,4,FC Twente,0,1,False,13,0,0,0,0,0,0,0,0,0,0,0,1,60,1,0,0,0
 558,132,15,2026-12-05T17:45:00Z,False,13,Sparta Rotterdam,0,3,False,20,0,0,0,0,0,0,0,0,0,0,0,1,60,1,0,0,0
 558,136,16,2026-12-13T15:45:00Z,False,2,AZ,0,1,False,84,0,0,1,0,0,0,0,1,0,0,0,2,60,2,1,0,1
+558,150,17,2026-12-20T11:15:00Z,True,16,ADO Den Haag,3,0,False,90,0,1,1,0,0,0,0,0,0,0,0,6,60,2,0,0,0

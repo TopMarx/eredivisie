@@ -15,3 +15,4 @@ player_id,fixture_id,gameweek,kickoff_time,was_home,opponent_team_id,opponent_te
 519,126,14,2026-11-28T20:00:00Z,True,13,Sparta Rotterdam,2,2,False,16,0,0,0,0,0,0,0,0,0,0,0,1,49,362,36,16,20
 519,135,15,2026-12-06T11:15:00Z,False,12,sc Heerenveen,2,1,False,6,0,0,0,0,0,0,0,0,0,0,0,1,49,373,24,12,12
 519,137,16,2026-12-13T19:00:00Z,False,1,Ajax,2,1,False,10,0,0,0,0,0,0,0,0,0,0,0,1,49,377,21,15,6
+519,152,17,2026-12-20T13:30:00Z,True,3,FC Groningen,1,2,False,90,1,0,0,2,0,0,0,0,0,0,1,7,49,384,25,20,5
